@@ -106,6 +106,20 @@
 - 画风库不预置预览图；需要图片时可自行把图片放入 `lib/style-previews/<画风id>.jpg`（例如 `lib/style-previews/style-xianxia-guoman-2d.jpg`），打开画风库时会自动显示；不提供图片时卡片只显示分类与文字说明。
 - 已有视频项目里若没有镜头（尚未跑 AI 剧本），无法生视频；漫画项目不能生成视频。
 
+## 国内 GitHub 加速
+
+如果你的网络访问 GitHub 很慢或超时，可以通过 git 全局代理让 `clone` / `pull` / `push` 走镜像站：
+
+```powershell
+# 设置代理（二选一）
+git config --global url."https://ghproxy.net/https://github.com/".insteadOf https://github.com/
+
+# 取消代理（恢复直连）
+git config --global --unset url."https://ghproxy.net/https://github.com/".insteadOf
+```
+
+设置后所有 GitHub 仓库的 git 操作都会自动走代理，不用每个仓库单独配。浏览器访问 GitHub 页面可以配合镜像站（如 `https://gh-proxy.com/https://github.com/你的仓库`）。
+
 ## 验证
 
 ```powershell
