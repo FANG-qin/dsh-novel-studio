@@ -111,14 +111,14 @@
 如果你的网络访问 GitHub 很慢或超时，可以通过 git 全局代理让 `clone` / `pull` / `push` 走镜像站：
 
 ```powershell
-# 设置代理（二选一）
+# 设置代理（加速 clone / pull）
 git config --global url."https://ghproxy.net/https://github.com/".insteadOf https://github.com/
 
-# 取消代理（恢复直连）
+# 取消代理（恢复直连；push 时需要，因为镜像站不转发认证）
 git config --global --unset url."https://ghproxy.net/https://github.com/".insteadOf
 ```
 
-设置后所有 GitHub 仓库的 git 操作都会自动走代理，不用每个仓库单独配。浏览器访问 GitHub 页面可以配合镜像站（如 `https://gh-proxy.com/https://github.com/你的仓库`）。
+设置后 `clone` 和 `pull` 走代理加速；需要 `push` 时先取消代理（上面第二条命令），推送完再设回来。浏览器访问 GitHub 页面可以配合镜像站（如 `https://gh-proxy.com/https://github.com/你的仓库`）。
 
 ## 验证
 
