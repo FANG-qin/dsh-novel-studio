@@ -1,0 +1,8 @@
+# 本地个人资料与调试产物（不入库）
+_personal/
+.dsh-novel-studio/
+node_modules/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+# dsh-novel-studio bundle 层：Host 工具 + 面板 remote 服务。
+- insert:
+    - id: dsh-novel-studio
+      name: dsh-novel-studio
+    - id: dsh-novel-studio-remote
+      name: dsh-novel-studio/remote
